@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Tailwind Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-blue-900 text-white text-center p-8">
+        <h1 class="text-3xl font-bold">
+            Welcome to My Website
+        </h1>
+        <p class="mt-2">Discover our amazing features.</p>
+    </header>
+
+    <!-- Features Section -->
+    <main>
+        <section class="max-w-6xl mx-auto p-6">
+            <h2 class="text-2xl font-bold text-center mb-6">
+                Our Features
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <article class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-bold mb-2">Easy to Use</h3>
+                    <p>A simple and user-friendly experience.</p>
+                </article>
+
+                <article class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-bold mb-2">Responsive Design</h3>
+                    <p>Works on phones, tablets, and computers.</p>
+                </article>
+
+                <article class="bg-white p-6 rounded-lg shadow">
+                    <h3 class="text-xl font-bold mb-2">Accessible</h3>
+                    <p>Easy to use for different types of users.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="text-center p-10 bg-yellow-100">
+            <h2 class="text-2xl font-bold mb-4">
+                Ready to Get Started?
+            </h2>
+
+            <a href="#footer"
+               class="inline-block bg-yellow-500 text-black font-bold px-6 py-3 rounded-lg hover:bg-yellow-600 focus-visible:outline focus-visible:outline-4 focus-visible:outline-blue-800">
+                Call to Action
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-gray-900 text-white text-center p-6">
+        <p>&copy; 2026 My Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+
